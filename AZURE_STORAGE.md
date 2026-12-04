@@ -2,7 +2,7 @@
 
 EngineeringAtlas now uses **.NET 10 isolated Azure Functions** and **private Azure Blob Storage** for signed-in learning data. A browser cache remains available for queued edits and interrupted connections.
 
-The user-facing guide and exercises are available at `/#/storage-lab`; their source is `public/azure-storage-lab.md`.
+The user-facing guide and exercises are available at `/storage-lab`; their source is `public/azure-storage-lab.md`.
 
 ## Architecture
 
