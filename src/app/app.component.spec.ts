@@ -8,7 +8,9 @@ import { RoadmapsComponent } from './roadmaps.component';
 import { ProgressService } from './progress.service';
 import { provideAtlasPrimeNG } from './prime-theme';
 import { AppComponent } from './app.component';
+import { DashboardComponent } from './dashboard.component';
 import { CloudSyncService } from './cloud-sync.service';
+import { Router } from '@angular/router';
 import { signal } from '@angular/core';
 
 describe('Angular navigation and forms', () => {
@@ -22,6 +24,14 @@ describe('Angular navigation and forms', () => {
     const fixture=TestBed.createComponent(AppComponent); fixture.detectChanges();
     const link=fixture.nativeElement.querySelector('nav a[href="https://rogers-soft-tech.com/home"]') as HTMLAnchorElement | null;
     expect(link?.textContent).toContain('Rogers Soft Tech home');
+  });
+  it('serves the dashboard at the root and redirects the old dashboard URL', async () => {
+    const h=await RouterTestingHarness.create();
+    await h.navigateByUrl('/', DashboardComponent);
+    expect(h.routeNativeElement!.textContent).toContain('Make room for your next chapter.');
+
+    await h.navigateByUrl('/dashboard', DashboardComponent);
+    expect(TestBed.inject(Router).url).toBe('/');
   });
   it('filters roadmap cards through the rendered search field', async () => {
     const h=await RouterTestingHarness.create(); await h.navigateByUrl('/roadmaps',RoadmapsComponent);

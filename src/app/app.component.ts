@@ -17,11 +17,11 @@ import { CloudStatusComponent } from './cloud-status.component';
     <aside>
       <div class="brand-section">
         <img src="rogers-soft-tech-logo.png" alt="Rogers Soft Tech" class="brand-logo" />
-        <a class="brand" routerLink="/dashboard"><span>◈</span> ATLAS<small>ENGINEERING GROWTH</small></a>
+        <a class="brand" routerLink="/"><span>◈</span> ATLAS<small>ENGINEERING GROWTH</small></a>
       </div>
       <p class="eyebrow">YOUR WORKSPACE</p>
       <nav aria-label="Main navigation">
-        <a routerLink="/dashboard" routerLinkActive="active">▦ &nbsp; Overview</a>
+        <a routerLink="/" routerLinkActive="active">▦ &nbsp; Overview</a>
         <a routerLink="/roadmaps" routerLinkActive="active">▤ &nbsp; Learning roadmaps</a>
         <a routerLink="/courses" routerLinkActive="active">▥ &nbsp; Course library</a>
         <a routerLink="/takeaways" routerLinkActive="active">✧ &nbsp; My takeaways</a>

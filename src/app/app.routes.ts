@@ -6,8 +6,8 @@ import { ModuleComponent } from './module.component';
 import { TakeawaysComponent } from './takeaways.component';
 
 export const routes: Routes = [
-  { path: '', pathMatch: 'full', redirectTo: 'dashboard' },
-  { path: 'dashboard', component: DashboardComponent },
+  { path: '', pathMatch: 'full', component: DashboardComponent },
+  { path: 'dashboard', pathMatch: 'full', redirectTo: '' },
   { path: 'roadmaps', component: RoadmapsComponent },
   { path: 'topic/:id', component: TopicComponent },
   { path: 'module/:id', component: ModuleComponent },
@@ -15,5 +15,5 @@ export const routes: Routes = [
   { path: 'courses', loadComponent: () => import('./courses.component').then(m=>m.CoursesComponent) },
   { path: 'courses/:id', loadComponent: () => import('./course-reader.component').then(m=>m.CourseReaderComponent) },
   { path: 'storage-lab', loadComponent: () => import('./storage-lab.component').then(m=>m.StorageLabComponent) },
-  { path: '**', redirectTo: 'dashboard' }
+  { path: '**', redirectTo: '' }
 ];
