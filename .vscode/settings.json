@@ -27,5 +27,11 @@
         "titleBar.activeForeground": "#15202b",
         "titleBar.inactiveBackground": "#7fc9e899",
         "titleBar.inactiveForeground": "#15202b99"
-    }
+    },
+    "azureFunctions.deploySubpath": "api/bin/Release/net10.0/publish",
+    "azureFunctions.projectLanguage": "C#",
+    "azureFunctions.projectRuntime": "~4",
+    "debug.internalConsoleOptions": "neverOpen",
+    "azureFunctions.preDeployTask": "publish (functions)",
+    "microsoft-authentication.implementation": "msal-no-broker"
 }
