@@ -5,7 +5,10 @@ import { topics } from './curriculum';
 import { TopicCardComponent } from './topic-card.component';
 
 @Component({ selector: 'atlas-dashboard', imports: [RouterLink, TopicCardComponent], template: `
-  <div class="intro"><div class="tag">YOUR GROWTH, BY DESIGN</div><h1>Make room for your next chapter.</h1><p>A focused workspace for technical depth, thoughtful leadership, and steady progress.</p></div>
+  <div class="intro dashboard-intro">
+    <div><div class="tag">YOUR GROWTH, BY DESIGN</div><h1>Make room for your next chapter.</h1><p>A focused workspace for technical depth, thoughtful leadership, and steady progress.</p></div>
+    <img class="dashboard-emblem" src="engineering-atlas-emblem.png" alt="Engineering Atlas emblem" width="144" height="144" />
+  </div>
   <div class="stats">
     <div class="stat"><small>OVERALL PROGRESS</small><strong>{{percent()}}%</strong><small>{{p.completed().length}} of {{total}} modules complete</small></div>
     <div class="stat"><small>YOUR ROADMAPS</small><strong>13</strong><small>6 technical · 7 leadership</small></div>

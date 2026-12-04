@@ -31,6 +31,7 @@ describe('Angular navigation and forms', () => {
     const h=await RouterTestingHarness.create();
     await h.navigateByUrl('/', DashboardComponent);
     expect(h.routeNativeElement!.textContent).toContain('Make room for your next chapter.');
+    expect(h.routeNativeElement!.querySelector('img[alt="Engineering Atlas emblem"]')?.getAttribute('src')).toBe('engineering-atlas-emblem.png');
 
     await h.navigateByUrl('/dashboard', DashboardComponent);
     expect(TestBed.inject(Router).url).toBe('/');
