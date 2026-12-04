@@ -22,8 +22,10 @@ describe('Angular navigation and forms', () => {
       courses: { pendingCount: signal(0) }, conflict: signal(false), legacyAvailable: signal(false)
     } });
     const fixture=TestBed.createComponent(AppComponent); fixture.detectChanges();
-    const link=fixture.nativeElement.querySelector('nav a[href="https://rogers-soft-tech.com/home"]') as HTMLAnchorElement | null;
+    const link=fixture.nativeElement.querySelector('nav a[href="https://rogers-soft-tech.com/"]') as HTMLAnchorElement | null;
     expect(link?.textContent).toContain('Rogers Soft Tech home');
+    const logoLink=fixture.nativeElement.querySelector('.brand-section a[href="https://rogers-soft-tech.com/"]') as HTMLAnchorElement | null;
+    expect(logoLink?.querySelector('img')?.getAttribute('alt')).toBe('Rogers Soft Tech');
   });
   it('serves the dashboard at the root and redirects the old dashboard URL', async () => {
     const h=await RouterTestingHarness.create();
